@@ -41,6 +41,14 @@ with_api(Parent) do
 end
 ```
 
+Testing a specific domain/port. The `:domain` option takes a domain to send the request to. Make sure to include the port!
+
+``` ruby
+with_api(Parent) do
+  post_request(:domain => 'foobar.localhost:42', :path => '/sub') do ...
+end
+```
+
 You can specify a path for storage of log output by passing the path to the desired logfile, relative to the application root, as follows:
 
 ``` ruby
