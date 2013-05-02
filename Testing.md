@@ -41,7 +41,7 @@ with_api(Parent) do
 end
 ```
 
-Testing a specific domain/port. The `:domain` option takes a domain to send the request to. Make sure to include the port!
+The `:domain` option sends a request to a specific domain and port. The `:domain` parameter can be used in conjunction with the `:path` parameter.
 
 ``` ruby
 with_api(Parent) do
