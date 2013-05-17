@@ -6,7 +6,7 @@ If the plugin is designed to do periodic work, then remember that it will run al
 
 ```ruby
 class MyPlugin
-    def initialize(port, config, status, logger)
+    def initialize(address, port, config, status, logger)
         # your initialization logic
     end
 
@@ -27,7 +27,7 @@ module Goliath
   module Plugin
 
     class Latency
-      def initialize(port, config, status, logger)
+      def initialize(address, port, config, status, logger)
         @logger = logger
         @last = Time.now.to_f
       end
@@ -76,7 +76,7 @@ module Goliath
   module Plugin
     class Ganglia
 
-      def initialize(port, config, status, logger)
+      def initialize(address, port, config, status, logger)
         @port = port
         @status = status
         @config = config
