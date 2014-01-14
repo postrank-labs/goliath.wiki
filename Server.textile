@@ -27,6 +27,7 @@ SSL options:
 </code></pre>
 Common options:
 <pre><code>
+    -C, --console                    Start a console
     -v, --verbose                    Enable verbose logging (default: false)
     -h, --help                       Display help message
 </code></pre>
