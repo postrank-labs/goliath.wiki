@@ -15,3 +15,13 @@ require 'einhorn/worker'
 Einhorn::Worker.ack!
 ```
 
+When you need to upgrade your code simple run `einhornsh -e upgrade` command. Once the new workers have been spawned and ack'd, Einhorn will send each old worker a SIGUSR2. SIGUSR2 should be interpreted as a request for a graceful shutdown.
+
+## Additional
+
+* You can dynamically change the number of Einhorn child processes (`einhornsh -e set_workers N`).
+* Einhorn has no dependencies outside of the Ruby standard library.
+
+## Example
+
+https://github.com/fatum/goliath-zero-downtime
