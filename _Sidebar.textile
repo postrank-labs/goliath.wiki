@@ -8,3 +8,4 @@
 * "Asynchronous HTTP, MySQL, etc":https://github.com/postrank-labs/goliath/wiki/Asynchronous-Processing
 * "Streaming with Goliath":https://github.com/postrank-labs/goliath/wiki/Streaming
 * "Sample HAProxy config":https://github.com/postrank-labs/goliath/wiki/HAProxy
+* "Zero downtime restart":https://github.com/postrank-labs/goliath/wiki/Zero-downtime-restart
