@@ -19,7 +19,7 @@ When you need to upgrade your code simple run `einhornsh -e upgrade` command. On
 
 ## Additional
 
-* You can dynamically change the number of Einhorn child processes (`einhornsh -e set_workers N`).
+* You can dynamically change the number of Einhorn child processes (`einhornsh -e 'set_workers N'`).
 * Einhorn has no dependencies outside of the Ruby standard library.
 
 ## Example
