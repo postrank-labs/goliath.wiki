@@ -2,7 +2,7 @@ Goliath could be restarted seamlessly using shared socket manager [Einhorn](http
 
 ## How it works?
 
-Your should run goliath using `einhorn -n WORKERS -b 127.0.0.1:3000 ruby app.rb --einhorn` command.
+Your should run goliath using `einhorn -n COUNT -b 127.0.0.1:3000 ruby app.rb --einhorn` command.
 
 Then Einhorn will open socket on Einhorn process and spawn goliath's processes which will receive socket's file descriptor number using environment variable. Goliath should be spawned with `--einhorn` option which tell them to attach server to already opened socket. 
 
