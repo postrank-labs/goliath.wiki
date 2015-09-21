@@ -1,9 +1,7 @@
-see the spec/integration directory which contains tests for the example applications
+See the spec/integration directory which contains tests for the example applications. You should add `em-synchrony` to your Gemfile.
 
-You probably want to bump these gems to the github versions:
 ```ruby
-gem 'em-http-request', :git => 'https://github.com/igrigorik/em-http-request.git'
-gem 'goliath',         :git => 'https://github.com/postrank-labs/goliath.git'
+gem 'em-synchrony'
 ```
 Use the goliath testing helpers:
 
